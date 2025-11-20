@@ -10,4 +10,5 @@ urlpatterns = [
    path('auth/', include('rest_framework.urls')),
 ]
 
+urlpatterns = format_suffix_patterns(urlpatterns)
 
